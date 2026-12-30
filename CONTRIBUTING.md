@@ -46,24 +46,6 @@ microcontrollers and FPGAs alike.
 4. Open the pull request. Please say how you tested it — ideally "built and
    flashed Blink from Runeweave on this hardware".
 
-## Adding a ClickClack module
-
-A snap-on module is one file too, at `modules/<maker>/<module-id>.json` (copy
-`modules/solderpop/motionsense.json`). Its facts come from the hardware
-spreadsheet, `clickclack-hardware/docs/ClickClack_Pin_Allocation.ods`; say
-which sheet in `source`.
-
-| Field | Why it matters |
-| --- | --- |
-| `interface`, `i2c` | The bus, default address and strap-selected alternates. Addresses must be unique per bus: the mainboard tells modules apart by scanning it. |
-| `connectorPins` | The 34-pin connector positions the module uses, and the signal on each. |
-| `detection` | `i2c-scan` if the mainboard can find it by address, `manual` if it is added by hand. |
-| `display` | `true` for displays: nothing stacks above them. |
-| `unverified` | Fields the hardware has not settled yet (`"i2c.address"` with `"address": null`). Allowed, and warned about on every pull request until fixed. |
-
-Apps (Learn, Studio) read the module list from the catalog, so a new module
-here shows up in them without an app change, once the kit can draw it.
-
 ## You own the board you add
 
 Every board file names a **maintainer**, and it is required. Adding a board is
