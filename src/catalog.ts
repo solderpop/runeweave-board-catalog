@@ -364,6 +364,9 @@ export const buildFromDirectory = async (
 
 // -------------------------------------------------------------- CODEOWNERS
 
+/** An organisation cannot own code, so SolderPop's own entries go to its maintainers team. */
+const codeOwner = (github: string): string => `@${github === 'solderpop' ? 'solderpop/maintainers' : github}`;
+
 /**
  * Turn maintainers into review rules: any pull request touching a board file
  * automatically requests its maintainer. This is what makes ownership real
@@ -384,7 +387,7 @@ export const renderCodeowners = (
   for (const b of [...boards].sort((x, y) => x.id.localeCompare(y.id))) {
     const owners = b.orphaned
       ? '@solderpop/maintainers'
-      : [b.maintainer, ...b.coMaintainers].map((m) => `@${m.github}`).join(' ');
+      : [b.maintainer, ...b.coMaintainers].map((m) => codeOwner(m.github)).join(' ');
     const note = b.orphaned ? '  # orphaned — open for adoption' : '';
     lines.push(`${boardsPath}/${sources[b.id] ?? `${b.id}.json`} ${owners}${note}`);
   }
@@ -400,7 +403,7 @@ export const renderModuleCodeowners = (
   [...modules]
     .sort((x, y) => x.id.localeCompare(y.id))
     .map((m) => {
-      const owners = m.orphaned ? '@solderpop/maintainers' : [m.maintainer, ...m.coMaintainers].map((o) => `@${o.github}`).join(' ');
+      const owners = m.orphaned ? '@solderpop/maintainers' : [m.maintainer, ...m.coMaintainers].map((o) => codeOwner(o.github)).join(' ');
       return `${modulesPath}/${sources[m.id] ?? `${m.id}.json`} ${owners}${m.orphaned ? '  # orphaned — open for adoption' : ''}\n`;
     })
     .join('');
