@@ -246,7 +246,7 @@ test('CODEOWNERS makes ownership enforceable: the maintainer reviews their own b
 test('the shipped CODEOWNERS names every board file where it actually is', async () => {
   const { catalog, sources } = await buildFromDirectory(BOARDS);
   const out = renderCodeowners(catalog!.boards, 'boards', sources);
-  assert.match(out, /^boards\/solderpop\/clickclack-spark\.json @solderpop$/m);
+  assert.match(out, /^boards\/solderpop\/clickclack-spark\.json @solderpop\/maintainers$/m);
   assert.match(out, /^boards\/gowin\/tangnano9k\.json @mikkrohde$/m);
 });
 
