@@ -1,0 +1,167 @@
+{
+  "id": "nodemcu-v3",
+  "name": "NodeMCU v3 (LoLin)",
+  "vendor": "LoLin / NodeMCU",
+  "chip": "ESP8266 (ESP-12E)",
+  "platform": "mcu",
+  "toolchain": "arduino",
+  "fqbn": "esp8266:esp8266:nodemcuv2",
+  "core": "esp8266:esp8266",
+  "coreIndexUrl": "https://arduino.esp8266.com/stable/package_esp8266com_index.json",
+  "usb": [
+    {
+      "vid": "0x1a86",
+      "pid": "0x7523",
+      "shared": true
+    }
+  ],
+  "builtinLed": "D4",
+  "onboard": [
+    {
+      "role": "led",
+      "pin": "D4",
+      "activeLow": true,
+      "note": "blue LED on the ESP-12E module"
+    },
+    {
+      "role": "button",
+      "pin": "D3",
+      "activeLow": true,
+      "part": "FLASH button"
+    }
+  ],
+  "flashKb": 4096,
+  "ramKb": 80,
+  "pins": [
+    {
+      "name": "D0",
+      "number": 16,
+      "capabilities": [
+        "digital"
+      ],
+      "note": "GPIO16, no PWM, no interrupts or I2C; wire to RST for deep-sleep wake"
+    },
+    {
+      "name": "D1",
+      "number": 5,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "i2c-scl"
+      ],
+      "note": "GPIO5, I2C SCL (Wire)"
+    },
+    {
+      "name": "D2",
+      "number": 4,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "i2c-sda"
+      ],
+      "note": "GPIO4, I2C SDA (Wire)"
+    },
+    {
+      "name": "D3",
+      "number": 0,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ],
+      "note": "GPIO0, FLASH button, boot fails if pulled low"
+    },
+    {
+      "name": "D4",
+      "number": 2,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "uart-tx"
+      ],
+      "note": "GPIO2, on-board LED (active low), Serial1 TX, boot fails if pulled low"
+    },
+    {
+      "name": "D5",
+      "number": 14,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "spi"
+      ],
+      "note": "GPIO14, SPI SCK"
+    },
+    {
+      "name": "D6",
+      "number": 12,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "spi"
+      ],
+      "note": "GPIO12, SPI MISO"
+    },
+    {
+      "name": "D7",
+      "number": 13,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "spi"
+      ],
+      "note": "GPIO13, SPI MOSI"
+    },
+    {
+      "name": "D8",
+      "number": 15,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "spi"
+      ],
+      "note": "GPIO15, SPI SS, pulled low on the board, boot fails if pulled high"
+    },
+    {
+      "name": "RX",
+      "number": 3,
+      "capabilities": [
+        "digital",
+        "uart-rx"
+      ],
+      "note": "GPIO3, UART0 RX (Serial, USB bridge)"
+    },
+    {
+      "name": "TX",
+      "number": 1,
+      "capabilities": [
+        "digital",
+        "uart-tx"
+      ],
+      "note": "GPIO1, UART0 TX (Serial, USB bridge)"
+    },
+    {
+      "name": "A0",
+      "number": 17,
+      "capabilities": [
+        "analog-in"
+      ],
+      "note": "ADC0, 0-3.3 V through the on-board divider"
+    }
+  ],
+  "docsUrl": "https://arduino-esp8266.readthedocs.io/en/latest/boards.html#nodemcu-1-0-esp-12e-module",
+  "lastVerified": {
+    "date": "2026-12-09",
+    "runeweave": "0.2.1",
+    "core": "esp8266:esp8266@3.1.2",
+    "notes": "Flashed a CH340 board with blink and board-test: PASS 13/13 in popc monitor, and on the status light. The LED is GPIO2, which a program names D2 (the board prints D4 there). Opening the port does not reset the board; press RST to watch from boot. The ROM's 74880-baud boot output runs into the first debug line"
+  },
+  "tags": [
+    "esp8266",
+    "wifi"
+  ],
+  "maintainer": {
+    "name": "Mikkel Rohde",
+    "github": "mikkrohde"
+  },
+  "addedAt": "2026-12-02",
+  "status": "verified"
+}

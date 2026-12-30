@@ -1,0 +1,229 @@
+{
+  "id": "pro-micro",
+  "name": "Pro Micro (5V, 16 MHz)",
+  "vendor": "SparkFun",
+  "chip": "ATmega32U4",
+  "platform": "mcu",
+  "toolchain": "arduino",
+  "fqbn": "SparkFun:avr:promicro:cpu=16MHzatmega32U4",
+  "core": "SparkFun:avr",
+  "coreIndexUrl": "https://raw.githubusercontent.com/sparkfun/Arduino_Boards/main/IDE_Board_Manager/package_sparkfun_index.json",
+  "usb": [
+    {
+      "vid": "0x1b4f",
+      "pid": "0x9205"
+    },
+    {
+      "vid": "0x1b4f",
+      "pid": "0x9206"
+    },
+    {
+      "vid": "0x2341",
+      "pid": "0x8036",
+      "shared": true
+    },
+    {
+      "vid": "0x2341",
+      "pid": "0x0036",
+      "shared": true
+    }
+  ],
+  "builtinLed": "D17",
+  "onboard": [
+    {
+      "role": "led",
+      "pin": "D17",
+      "activeLow": true,
+      "note": "RX LED; the TX LED is on pin 30"
+    }
+  ],
+  "flashKb": 32,
+  "ramKb": 2,
+  "pins": [
+    {
+      "name": "D0",
+      "number": 0,
+      "capabilities": [
+        "digital",
+        "uart-rx"
+      ],
+      "note": "UART RX (Serial1), interrupt 2"
+    },
+    {
+      "name": "D1",
+      "number": 1,
+      "capabilities": [
+        "digital",
+        "uart-tx"
+      ],
+      "note": "UART TX (Serial1), interrupt 3"
+    },
+    {
+      "name": "D2",
+      "number": 2,
+      "capabilities": [
+        "digital",
+        "i2c-sda"
+      ],
+      "note": "I2C SDA (Wire), interrupt 1"
+    },
+    {
+      "name": "D3",
+      "number": 3,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "i2c-scl"
+      ],
+      "note": "I2C SCL (Wire), interrupt 0"
+    },
+    {
+      "name": "D4",
+      "number": 4,
+      "capabilities": [
+        "digital",
+        "analog-in"
+      ],
+      "note": "also A6"
+    },
+    {
+      "name": "D5",
+      "number": 5,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ]
+    },
+    {
+      "name": "D6",
+      "number": 6,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "analog-in"
+      ],
+      "note": "also A7"
+    },
+    {
+      "name": "D7",
+      "number": 7,
+      "capabilities": [
+        "digital"
+      ],
+      "note": "interrupt 4"
+    },
+    {
+      "name": "D8",
+      "number": 8,
+      "capabilities": [
+        "digital",
+        "analog-in"
+      ],
+      "note": "also A8"
+    },
+    {
+      "name": "D9",
+      "number": 9,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "analog-in"
+      ],
+      "note": "also A9"
+    },
+    {
+      "name": "D10",
+      "number": 10,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "analog-in"
+      ],
+      "note": "also A10"
+    },
+    {
+      "name": "D14",
+      "number": 14,
+      "capabilities": [
+        "digital",
+        "spi"
+      ],
+      "note": "SPI MISO"
+    },
+    {
+      "name": "D15",
+      "number": 15,
+      "capabilities": [
+        "digital",
+        "spi"
+      ],
+      "note": "SPI SCK"
+    },
+    {
+      "name": "D16",
+      "number": 16,
+      "capabilities": [
+        "digital",
+        "spi"
+      ],
+      "note": "SPI MOSI"
+    },
+    {
+      "name": "D17",
+      "number": 17,
+      "capabilities": [
+        "digital"
+      ],
+      "note": "RX LED (active low), SPI SS; not on a header"
+    },
+    {
+      "name": "A0",
+      "number": 18,
+      "capabilities": [
+        "digital",
+        "analog-in"
+      ]
+    },
+    {
+      "name": "A1",
+      "number": 19,
+      "capabilities": [
+        "digital",
+        "analog-in"
+      ]
+    },
+    {
+      "name": "A2",
+      "number": 20,
+      "capabilities": [
+        "digital",
+        "analog-in"
+      ]
+    },
+    {
+      "name": "A3",
+      "number": 21,
+      "capabilities": [
+        "digital",
+        "analog-in"
+      ]
+    }
+  ],
+  "docsUrl": "https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide",
+  "lastVerified": {
+    "date": "2026-12-09",
+    "runeweave": "0.2.1",
+    "core": "SparkFun:avr@1.1.13",
+    "notes": "Flashed a clone with the Leonardo bootloader (0x2341:0x8036) with blink and board-test-small: debug build PASS on the RX LED (D17) and in popc monitor. The debug build fits (27812 of 28672 bytes) once value reports are left out (popc after 0.2.1). Native USB: replug to watch from boot; results sent before the port is back are lost"
+  },
+  "tags": [
+    "avr",
+    "native-usb"
+  ],
+  "maintainer": {
+    "name": "Mikkel Rohde",
+    "github": "mikkrohde"
+  },
+  "addedAt": "2026-12-02",
+  "status": "verified"
+}

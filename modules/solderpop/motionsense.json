@@ -1,0 +1,44 @@
+{
+  "id": "motionsense",
+  "name": "MotionSense",
+  "vendor": "SolderPop",
+  "family": "clickclack",
+  "part": "LIS2DH12",
+  "role": "sensor",
+  "interface": "i2c",
+  "i2c": {
+    "bus": "primary",
+    "address": "0x18",
+    "alternates": [
+      "0x19"
+    ],
+    "select": "SA0"
+  },
+  "connectorPins": [
+    {
+      "pin": 7,
+      "signal": "SDA"
+    },
+    {
+      "pin": 9,
+      "signal": "SCL"
+    },
+    {
+      "pin": 11,
+      "signal": "INT"
+    }
+  ],
+  "detection": "i2c-scan",
+  "source": "LIS2DH12 per the hardware decision of 2026-11-18 and the compiler's clickclack/motionsense library (0x18, SA0 low); connector pins from Connector Spec v3 in clickclack-hardware-v3 docs/ClickClack_Pin_Allocation.ods. That sheet's I2C address map still lists an LSM6DS3 at 0x6A",
+  "maintainer": {
+    "name": "SolderPop Hardware",
+    "github": "solderpop",
+    "url": "https://solderpop.io"
+  },
+  "addedAt": "2026-11-17",
+  "lastVerified": {
+    "date": "2026-11-17",
+    "notes": "Transcribed from ClickClack_Pin_Allocation.ods; not yet checked on hardware"
+  },
+  "status": "official"
+}

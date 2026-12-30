@@ -1,0 +1,31 @@
+{
+  "id": "tangnano9k",
+  "name": "Sipeed Tang Nano 9K",
+  "vendor": "Sipeed",
+  "chip": "Gowin GW1NR-LV9QN88PC6/I6",
+  "platform": "fpga",
+  "fpga": {
+    "flow": "gowin",
+    "device": "GW1NR-LV9QN88PC6/I5",
+    "family": "GW1N-9C",
+    "clock": { "site": "52", "hz": 27000000, "ioStandard": "LVCMOS33", "pull": "up" },
+    "programmer": { "tool": "openFPGALoader", "board": "tangnano9k" }
+  },
+  "usb": [{ "vid": "0x0403", "pid": "0x6010" }],
+  "builtinLed": "D10",
+  "pins": [
+    { "name": "D3", "number": 3, "site": "3", "direction": "input", "ioStandard": "LVCMOS18", "pull": "up", "capabilities": ["digital"], "note": "button S1, low while pressed" },
+    { "name": "D4", "number": 4, "site": "4", "direction": "input", "ioStandard": "LVCMOS18", "pull": "up", "capabilities": ["digital"], "note": "button S2, low while pressed" },
+    { "name": "D10", "number": 10, "site": "10", "direction": "output", "activeLow": true, "ioStandard": "LVCMOS18", "pull": "none", "capabilities": ["digital"], "note": "LED 0, lit when low" },
+    { "name": "D11", "number": 11, "site": "11", "direction": "output", "activeLow": true, "ioStandard": "LVCMOS18", "pull": "none", "capabilities": ["digital"], "note": "LED 1, lit when low" },
+    { "name": "D13", "number": 13, "site": "13", "direction": "output", "activeLow": true, "ioStandard": "LVCMOS18", "pull": "none", "capabilities": ["digital"], "note": "LED 2, lit when low" },
+    { "name": "D14", "number": 14, "site": "14", "direction": "output", "activeLow": true, "ioStandard": "LVCMOS18", "pull": "none", "capabilities": ["digital"], "note": "LED 3, lit when low" },
+    { "name": "D15", "number": 15, "site": "15", "direction": "output", "activeLow": true, "ioStandard": "LVCMOS18", "pull": "none", "capabilities": ["digital"], "note": "LED 4, lit when low" },
+    { "name": "D16", "number": 16, "site": "16", "direction": "output", "activeLow": true, "ioStandard": "LVCMOS18", "pull": "none", "capabilities": ["digital"], "note": "LED 5, lit when low" }
+  ],
+  "tags": ["gowin", "fpga"],
+  "maintainer": { "name": "Mikkel Rohde", "github": "mikkrohde" },
+  "addedAt": "2026-10-20",
+  "lastVerified": { "date": "2026-10-20", "runeweave": "0.1.0", "notes": "blink-fpga and button-blink-fpga built with popc and loaded on a Tang Nano 9K: LED 2 blinks, button S1 works" },
+  "status": "community"
+}

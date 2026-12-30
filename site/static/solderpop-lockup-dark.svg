@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 0 202 56">
+  <!-- SolderPop lockup — for dark backgrounds (white "Solder") -->
+  <circle cx="22" cy="30" r="18" fill="#FF6B6B"/>
+  <circle cx="40" cy="14" r="8"  fill="none" stroke="#FF6B6B" stroke-width="2.5"/>
+  <circle cx="33" cy="20" r="2.2" fill="none" stroke="#FF6B6B" stroke-width="1.2"/>
+  <text x="58" y="36"
+        font-family="Arial, Helvetica, sans-serif"
+        font-weight="700"
+        font-size="26">
+    <tspan fill="white">Solder</tspan><tspan fill="#FF6B6B">Pop</tspan>
+  </text>
+</svg>

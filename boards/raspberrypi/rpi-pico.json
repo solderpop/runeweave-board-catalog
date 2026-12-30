@@ -1,0 +1,292 @@
+{
+  "id": "rpi-pico",
+  "name": "Raspberry Pi Pico",
+  "vendor": "Raspberry Pi",
+  "chip": "RP2040",
+  "platform": "mcu",
+  "toolchain": "arduino",
+  "fqbn": "rp2040:rp2040:rpipico",
+  "core": "rp2040:rp2040",
+  "coreIndexUrl": "https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json",
+  "usb": [
+    {
+      "vid": "0x2e8a",
+      "pid": "0x000a"
+    }
+  ],
+  "builtinLed": "D25",
+  "flashKb": 2048,
+  "ramKb": 264,
+  "pins": [
+    {
+      "name": "D0",
+      "number": 0,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "uart-tx"
+      ],
+      "note": "GP0, UART0 TX (Serial1)"
+    },
+    {
+      "name": "D1",
+      "number": 1,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "uart-rx"
+      ],
+      "note": "GP1, UART0 RX (Serial1)"
+    },
+    {
+      "name": "D2",
+      "number": 2,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ],
+      "note": "GP2"
+    },
+    {
+      "name": "D3",
+      "number": 3,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ],
+      "note": "GP3"
+    },
+    {
+      "name": "D4",
+      "number": 4,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "i2c-sda"
+      ],
+      "note": "GP4, I2C0 SDA (Wire)"
+    },
+    {
+      "name": "D5",
+      "number": 5,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "i2c-scl"
+      ],
+      "note": "GP5, I2C0 SCL (Wire)"
+    },
+    {
+      "name": "D6",
+      "number": 6,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ],
+      "note": "GP6"
+    },
+    {
+      "name": "D7",
+      "number": 7,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ],
+      "note": "GP7"
+    },
+    {
+      "name": "D8",
+      "number": 8,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ],
+      "note": "GP8"
+    },
+    {
+      "name": "D9",
+      "number": 9,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ],
+      "note": "GP9"
+    },
+    {
+      "name": "D10",
+      "number": 10,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ],
+      "note": "GP10"
+    },
+    {
+      "name": "D11",
+      "number": 11,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ],
+      "note": "GP11"
+    },
+    {
+      "name": "D12",
+      "number": 12,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ],
+      "note": "GP12"
+    },
+    {
+      "name": "D13",
+      "number": 13,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ],
+      "note": "GP13"
+    },
+    {
+      "name": "D14",
+      "number": 14,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ],
+      "note": "GP14"
+    },
+    {
+      "name": "D15",
+      "number": 15,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ],
+      "note": "GP15"
+    },
+    {
+      "name": "D16",
+      "number": 16,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "spi"
+      ],
+      "note": "GP16, SPI0 RX/MISO"
+    },
+    {
+      "name": "D17",
+      "number": 17,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "spi"
+      ],
+      "note": "GP17, SPI0 CS"
+    },
+    {
+      "name": "D18",
+      "number": 18,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "spi"
+      ],
+      "note": "GP18, SPI0 SCK"
+    },
+    {
+      "name": "D19",
+      "number": 19,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "spi"
+      ],
+      "note": "GP19, SPI0 TX/MOSI"
+    },
+    {
+      "name": "D20",
+      "number": 20,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ],
+      "note": "GP20"
+    },
+    {
+      "name": "D21",
+      "number": 21,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ],
+      "note": "GP21"
+    },
+    {
+      "name": "D22",
+      "number": 22,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ],
+      "note": "GP22"
+    },
+    {
+      "name": "D25",
+      "number": 25,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ],
+      "note": "GP25, the on-board LED. Not on the Pico W, whose LED is on the wireless chip"
+    },
+    {
+      "name": "D26",
+      "number": 26,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "analog-in"
+      ],
+      "note": "GP26, ADC0, also A0"
+    },
+    {
+      "name": "D27",
+      "number": 27,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "analog-in"
+      ],
+      "note": "GP27, ADC1, also A1"
+    },
+    {
+      "name": "D28",
+      "number": 28,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "analog-in"
+      ],
+      "note": "GP28, ADC2, also A2"
+    }
+  ],
+  "tags": [
+    "rp2040"
+  ],
+  "docsUrl": "https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html",
+  "maintainer": {
+    "name": "Mikkel Rohde",
+    "github": "mikkrohde"
+  },
+  "addedAt": "2026-10-20",
+  "lastVerified": {
+    "date": "2026-12-09",
+    "runeweave": "0.2.1",
+    "core": "rp2040:rp2040@6.3.0",
+    "notes": "Flashed with blink and board-test: PASS 13/13 in popc monitor, the LED (D25) as status light. Found by USB id. Native USB: replug to watch from boot"
+  },
+  "status": "verified"
+}

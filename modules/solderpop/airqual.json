@@ -1,0 +1,43 @@
+{
+  "id": "airqual",
+  "name": "AirQual",
+  "vendor": "SolderPop",
+  "family": "clickclack",
+  "role": "sensor",
+  "interface": "i2c",
+  "i2c": {
+    "bus": "primary",
+    "address": null,
+    "alternates": []
+  },
+  "connectorPins": [
+    {
+      "pin": 7,
+      "signal": "SDA"
+    },
+    {
+      "pin": 9,
+      "signal": "SCL"
+    }
+  ],
+  "detection": "manual",
+  "unverified": [
+    "part",
+    "interface",
+    "i2c.address",
+    "connectorPins",
+    "detection"
+  ],
+  "source": "Not in clickclack-hardware docs/ClickClack_Pin_Allocation.ods; hardware in clickclack-hardware sensors/AirQual. Listed so apps can offer it",
+  "maintainer": {
+    "name": "SolderPop Hardware",
+    "github": "solderpop",
+    "url": "https://solderpop.io"
+  },
+  "addedAt": "2026-11-17",
+  "lastVerified": {
+    "date": "2026-11-17",
+    "notes": "Transcribed from ClickClack_Pin_Allocation.ods; not yet checked on hardware"
+  },
+  "status": "official"
+}

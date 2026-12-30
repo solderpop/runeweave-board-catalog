@@ -1,0 +1,7 @@
+# The catalog alone: installing it needs no token. The website in site/ is a
+# project of its own (site/pnpm-workspace.yaml), because it needs SolderPop's
+# private kit.
+allowBuilds:
+  esbuild: true
+  workerd: true
+  sharp: false

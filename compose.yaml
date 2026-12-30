@@ -1,0 +1,14 @@
+services:
+  board-catalog:
+    build: .
+    image: ghcr.io/solderpop/board-catalog:latest
+    ports: ['8080:8080']
+    environment:
+      RUNEWEAVE_CATALOG_PUBLIC_URL: https://boards.solderpop.dev
+      RUNEWEAVE_CATALOG_REFRESH_MS: '60000'
+    # Mount the repo's board files to update the catalog without rebuilding.
+    # volumes:
+    #   - ./boards:/app/boards:ro
+    restart: unless-stopped
+    read_only: true
+    security_opt: ['no-new-privileges:true']

@@ -1,0 +1,25 @@
+{
+  "id": "icebreaker",
+  "name": "1BitSquared iCEBreaker",
+  "vendor": "1BitSquared",
+  "chip": "Lattice iCE40UP5K-SG48",
+  "platform": "fpga",
+  "fpga": {
+    "flow": "ice40",
+    "device": "up5k",
+    "package": "sg48",
+    "clock": { "site": "35", "hz": 12000000 },
+    "programmer": { "tool": "iceprog" }
+  },
+  "builtinLed": "D11",
+  "pins": [
+    { "name": "D10", "number": 10, "site": "10", "direction": "input", "pull": "up", "capabilities": ["digital"], "note": "user button, low while pressed" },
+    { "name": "D11", "number": 11, "site": "11", "direction": "output", "activeLow": true, "capabilities": ["digital"], "note": "red LED, lit when low" },
+    { "name": "D37", "number": 37, "site": "37", "direction": "output", "activeLow": true, "capabilities": ["digital"], "note": "green LED, lit when low" }
+  ],
+  "tags": ["ice40", "fpga"],
+  "maintainer": { "name": "Mikkel Rohde", "github": "mikkrohde" },
+  "addedAt": "2026-10-20",
+  "lastVerified": { "date": "2026-10-20", "notes": "Built to a bitstream with popc; not loaded on hardware" },
+  "status": "community"
+}

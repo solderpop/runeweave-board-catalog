@@ -1,0 +1,52 @@
+{
+  "id": "arduino-uno",
+  "name": "Arduino Uno",
+  "vendor": "Arduino",
+  "status": "verified",
+  "maintainer": {
+    "name": "SolderPop Hardware",
+    "github": "solderpop"
+  },
+  "addedAt": "2026-09-01",
+  "lastVerified": {
+    "date": "2026-09-12",
+    "core": "arduino:avr@1.8.6",
+    "notes": "Blink flashed on an Uno R3 (flashed from SolderPop 0.9.0-beta, before Runeweave)"
+  },
+  "chip": "ATmega328P",
+  "platform": "mcu",
+  "toolchain": "arduino",
+  "fqbn": "arduino:avr:uno",
+  "core": "arduino:avr",
+  "usb": [
+    {
+      "vid": "0x2341",
+      "pid": "0x0043"
+    }
+  ],
+  "builtinLed": "D13",
+  "flashKb": 32,
+  "ramKb": 2,
+  "tags": [
+    "avr",
+    "classic"
+  ],
+  "pins": [
+    {
+      "name": "D13",
+      "number": 13,
+      "capabilities": [
+        "digital"
+      ],
+      "note": "on-board LED"
+    },
+    {
+      "name": "A0",
+      "number": 14,
+      "capabilities": [
+        "digital",
+        "analog-in"
+      ]
+    }
+  ]
+}

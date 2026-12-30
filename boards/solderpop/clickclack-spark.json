@@ -1,0 +1,248 @@
+{
+  "id": "clickclack-spark",
+  "name": "ClickClack Spark",
+  "vendor": "SolderPop",
+  "official": true,
+  "status": "official",
+  "maintainer": {
+    "name": "SolderPop Hardware",
+    "github": "solderpop",
+    "url": "https://solderpop.io"
+  },
+  "addedAt": "2026-09-01",
+  "lastVerified": {
+    "date": "2026-11-18",
+    "notes": "Spark v2 (ESP32-C6, QFN40, external W25Q32 flash). Entry from the spark-v2-c6 schematic and Connector Spec v3; the board is not built yet. The C3 Spark was verified on production hardware on 2026-09-10."
+  },
+  "chip": "ESP32-C6",
+  "platform": "mcu",
+  "toolchain": "arduino",
+  "fqbn": "esp32:esp32:esp32c6",
+  "core": "esp32:esp32",
+  "coreIndexUrl": "https://espressif.github.io/arduino-esp32/package_esp32_index.json",
+  "fqbnOptions": {
+    "UploadSpeed": "921600",
+    "CDCOnBoot": "cdc"
+  },
+  "usb": [
+    {
+      "vid": "0x303a",
+      "pid": "0x1001"
+    }
+  ],
+  "builtinLed": "D4",
+  "flashKb": 4096,
+  "ramKb": 512,
+  "tags": [
+    "wifi",
+    "bluetooth",
+    "usb-c",
+    "clickclack"
+  ],
+  "pins": [
+    {
+      "name": "D0",
+      "number": 0,
+      "capabilities": [
+        "digital",
+        "analog-in"
+      ],
+      "note": "AIN0, connector pin 5"
+    },
+    {
+      "name": "D1",
+      "number": 1,
+      "capabilities": [
+        "digital",
+        "analog-in"
+      ],
+      "note": "AIN1, connector pin 10"
+    },
+    {
+      "name": "D2",
+      "number": 2,
+      "capabilities": [
+        "digital",
+        "spi"
+      ],
+      "note": "SPI_CIPO, connector pin 20"
+    },
+    {
+      "name": "D3",
+      "number": 3,
+      "capabilities": [
+        "digital"
+      ],
+      "note": "INT, connector pin 11: shared open-drain interrupt"
+    },
+    {
+      "name": "D4",
+      "number": 4,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ],
+      "note": "GPIO_A / LED, connector pin 13: the on-board RGB LED's data line (R15, DNP to free the pin). Strapping pin"
+    },
+    {
+      "name": "D5",
+      "number": 5,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ],
+      "note": "GPIO_B, connector pin 8. Strapping pin"
+    },
+    {
+      "name": "D6",
+      "number": 6,
+      "capabilities": [
+        "digital",
+        "i2c-sda"
+      ],
+      "note": "SDA, connector pin 7: sensor bus (LP I2C), 4.7k pull-ups"
+    },
+    {
+      "name": "D7",
+      "number": 7,
+      "capabilities": [
+        "digital",
+        "i2c-scl"
+      ],
+      "note": "SCL, connector pin 9: sensor bus (LP I2C)"
+    },
+    {
+      "name": "D8",
+      "number": 8,
+      "capabilities": [
+        "digital",
+        "i2c-scl"
+      ],
+      "note": "SCL2, connector pin 24: power-IC bus. Strapping pin: must not be held low at reset"
+    },
+    {
+      "name": "D9",
+      "number": 9,
+      "capabilities": [
+        "digital"
+      ],
+      "note": "GPIO_BOOT, connector pin 19, 10k pull-up: the user button (active low); low at reset enters download mode"
+    },
+    {
+      "name": "D10",
+      "number": 10,
+      "capabilities": [
+        "digital",
+        "i2c-sda"
+      ],
+      "note": "SDA2, connector pin 26: power-IC bus"
+    },
+    {
+      "name": "D11",
+      "number": 11,
+      "capabilities": [
+        "digital",
+        "uart-rx"
+      ],
+      "note": "UART_RX_ALT, connector pin 28"
+    },
+    {
+      "name": "D16",
+      "number": 16,
+      "capabilities": [
+        "digital",
+        "uart-tx"
+      ],
+      "note": "UART_TX, connector pin 15"
+    },
+    {
+      "name": "D17",
+      "number": 17,
+      "capabilities": [
+        "digital",
+        "uart-rx"
+      ],
+      "note": "UART_RX, connector pin 17"
+    },
+    {
+      "name": "D18",
+      "number": 18,
+      "capabilities": [
+        "digital",
+        "spi"
+      ],
+      "note": "SPI_CS0, connector pin 18"
+    },
+    {
+      "name": "D19",
+      "number": 19,
+      "capabilities": [
+        "digital",
+        "spi"
+      ],
+      "note": "SPI_SCK, connector pin 16"
+    },
+    {
+      "name": "D20",
+      "number": 20,
+      "capabilities": [
+        "digital",
+        "spi"
+      ],
+      "note": "SPI_COPI, connector pin 14"
+    },
+    {
+      "name": "D21",
+      "number": 21,
+      "capabilities": [
+        "digital",
+        "spi"
+      ],
+      "note": "SPI_CS2, connector pin 6"
+    },
+    {
+      "name": "D22",
+      "number": 22,
+      "capabilities": [
+        "digital",
+        "spi"
+      ],
+      "note": "SPI_CS1, connector pin 4"
+    },
+    {
+      "name": "D23",
+      "number": 23,
+      "capabilities": [
+        "digital"
+      ],
+      "note": "I2S_CLK, connector pin 12"
+    },
+    {
+      "name": "D27",
+      "number": 27,
+      "capabilities": [
+        "digital",
+        "uart-tx"
+      ],
+      "note": "UART_TX_ALT, connector pin 30 (the VDD_SPI pin; flash powered from 3.3 V)"
+    }
+  ],
+  "onboard": [
+    {
+      "role": "rgb-led",
+      "pin": "D4",
+      "part": "WS2812-class RGB LED",
+      "note": "LED_DIN on GPIO_A (connector pin 13), per the spark-v2-c6 schematic"
+    },
+    {
+      "role": "button",
+      "pin": "D9",
+      "activeLow": true,
+      "note": "User button on GPIO9, sharing GPIO_BOOT and its 10k pull-up: held at reset it enters download mode. To be added to the spark-v2-c6 schematic in place of JP2. The power button is a soft latch (PWR_HOLD on GPIO15) with no GPIO",
+      "part": "tactile switch to ground"
+    }
+  ],
+  "stack": {
+    "maxModules": 4
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "id": "esp32-devkit-v1",
+  "name": "ESP32 DevKit V1",
+  "vendor": "DOIT",
+  "chip": "ESP32 (ESP32-WROOM-32)",
+  "platform": "mcu",
+  "toolchain": "arduino",
+  "fqbn": "esp32:esp32:esp32doit-devkit-v1",
+  "core": "esp32:esp32",
+  "coreIndexUrl": "https://espressif.github.io/arduino-esp32/package_esp32_index.json",
+  "builtinLed": "D2",
+  "onboard": [
+    {
+      "role": "led",
+      "pin": "D2",
+      "note": "blue LED"
+    }
+  ],
+  "flashKb": 4096,
+  "ramKb": 520,
+  "pins": [
+    {
+      "name": "TX0",
+      "number": 1,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "uart-tx"
+      ],
+      "note": "UART0 TX (Serial, USB bridge)"
+    },
+    {
+      "name": "D2",
+      "number": 2,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "analog-in",
+        "touch"
+      ],
+      "note": "on-board blue LED; strapping pin, ADC2. ADC2 is unusable while Wi-Fi is on"
+    },
+    {
+      "name": "RX0",
+      "number": 3,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "uart-rx"
+      ],
+      "note": "UART0 RX (Serial, USB bridge)"
+    },
+    {
+      "name": "D4",
+      "number": 4,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "analog-in",
+        "touch"
+      ],
+      "note": "ADC2. ADC2 is unusable while Wi-Fi is on"
+    },
+    {
+      "name": "D5",
+      "number": 5,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "spi"
+      ],
+      "note": "strapping pin, VSPI SS"
+    },
+    {
+      "name": "D12",
+      "number": 12,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "analog-in",
+        "touch"
+      ],
+      "note": "strapping pin (flash voltage), must be low at boot, ADC2. ADC2 is unusable while Wi-Fi is on"
+    },
+    {
+      "name": "D13",
+      "number": 13,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "analog-in",
+        "touch"
+      ],
+      "note": "ADC2. ADC2 is unusable while Wi-Fi is on"
+    },
+    {
+      "name": "D14",
+      "number": 14,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "analog-in",
+        "touch"
+      ],
+      "note": "ADC2. ADC2 is unusable while Wi-Fi is on"
+    },
+    {
+      "name": "D15",
+      "number": 15,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "analog-in",
+        "touch"
+      ],
+      "note": "strapping pin, ADC2. ADC2 is unusable while Wi-Fi is on"
+    },
+    {
+      "name": "RX2",
+      "number": 16,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ],
+      "note": "UART2 RX (Serial2)"
+    },
+    {
+      "name": "TX2",
+      "number": 17,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ],
+      "note": "UART2 TX (Serial2)"
+    },
+    {
+      "name": "D18",
+      "number": 18,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "spi"
+      ],
+      "note": "VSPI SCK"
+    },
+    {
+      "name": "D19",
+      "number": 19,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "spi"
+      ],
+      "note": "VSPI MISO"
+    },
+    {
+      "name": "D21",
+      "number": 21,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "i2c-sda"
+      ],
+      "note": "I2C SDA (Wire)"
+    },
+    {
+      "name": "D22",
+      "number": 22,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "i2c-scl"
+      ],
+      "note": "I2C SCL (Wire)"
+    },
+    {
+      "name": "D23",
+      "number": 23,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "spi"
+      ],
+      "note": "VSPI MOSI"
+    },
+    {
+      "name": "D25",
+      "number": 25,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "analog-in",
+        "dac"
+      ],
+      "note": "DAC1, ADC2. ADC2 is unusable while Wi-Fi is on"
+    },
+    {
+      "name": "D26",
+      "number": 26,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "analog-in",
+        "dac"
+      ],
+      "note": "DAC2, ADC2. ADC2 is unusable while Wi-Fi is on"
+    },
+    {
+      "name": "D27",
+      "number": 27,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "analog-in",
+        "touch"
+      ],
+      "note": "ADC2. ADC2 is unusable while Wi-Fi is on"
+    },
+    {
+      "name": "D32",
+      "number": 32,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "analog-in",
+        "touch"
+      ],
+      "note": "ADC1"
+    },
+    {
+      "name": "D33",
+      "number": 33,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "analog-in",
+        "touch"
+      ],
+      "note": "ADC1"
+    },
+    {
+      "name": "D34",
+      "number": 34,
+      "capabilities": [
+        "digital",
+        "analog-in"
+      ],
+      "note": "input only, ADC1"
+    },
+    {
+      "name": "D35",
+      "number": 35,
+      "capabilities": [
+        "digital",
+        "analog-in"
+      ],
+      "note": "input only, ADC1"
+    },
+    {
+      "name": "VP",
+      "number": 36,
+      "capabilities": [
+        "digital",
+        "analog-in"
+      ],
+      "note": "input only, ADC1 (SVP)"
+    },
+    {
+      "name": "VN",
+      "number": 39,
+      "capabilities": [
+        "digital",
+        "analog-in"
+      ],
+      "note": "input only, ADC1 (SVN)"
+    }
+  ],
+  "docsUrl": "https://docs.espressif.com/projects/arduino-esp32/en/latest/boards/boards.html",
+  "lastVerified": {
+    "date": "2026-12-09",
+    "runeweave": "0.2.1",
+    "core": "esp32:esp32@3.3.12",
+    "notes": "Flashed a CP2102 board with blink and board-test: PASS 13/13 in popc monitor, the blue LED (D2) as status light. Found by its shared USB id"
+  },
+  "tags": [
+    "esp32",
+    "wifi",
+    "bluetooth"
+  ],
+  "maintainer": {
+    "name": "Mikkel Rohde",
+    "github": "mikkrohde"
+  },
+  "addedAt": "2026-12-02",
+  "status": "verified",
+  "usb": [
+    {
+      "vid": "0x10c4",
+      "pid": "0xea60",
+      "shared": true
+    },
+    {
+      "vid": "0x1a86",
+      "pid": "0x7523",
+      "shared": true
+    }
+  ]
+}

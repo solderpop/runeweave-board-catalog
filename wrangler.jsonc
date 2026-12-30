@@ -1,0 +1,7 @@
+{
+  "name": "runeweave-board-catalog",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./public" },
+  "previews": {},
+  "routes": [{ "pattern": "boards.solderpop.dev", "custom_domain": true }]
+}

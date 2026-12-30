@@ -1,0 +1,9 @@
+# The website is a pnpm project of its own, so that installing the catalog at
+# the repository root never needs access to SolderPop's private kit.
+allowBuilds:
+  esbuild: true
+
+# pnpm waits a while before installing a newly published version. SolderPop's
+# own kit is ours, so its releases are used right away.
+minimumReleaseAgeExclude:
+  - '@solderpop/*'

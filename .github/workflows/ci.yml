@@ -1,0 +1,65 @@
+# Every pull request: the catalog compiles, every board file is valid, the
+# tests pass, CODEOWNERS matches the maintainers in the board files, and the
+# static API documents build.
+#
+# The website (site/) uses SolderPop's private kit, @solderpop/ui, which only
+# installs with a solderpop token. Forks and their pull requests get no such
+# token, so the website is a pnpm project of its own (site/), the catalog job
+# never installs it, and the website job runs only in SolderPop's repository.
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - run: pnpm validate
+      - run: pnpm test
+      - run: pnpm codeowners:check
+      - run: pnpm build:static
+
+  site:
+    if: >-
+      github.repository == 'solderpop/runeweave-board-catalog' &&
+      (github.event_name == 'push' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: read
+    # Read access to the private kit: the RW_KIT_TOKEN repository secret, a
+    # read:packages token. Without it, the workflow's own token
+    # is tried, which only works if every @solderpop package lists this
+    # repository under "Manage Actions access".
+    env:
+      RW_KIT_TOKEN: ${{ secrets.RW_KIT_TOKEN || secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: |
+            pnpm-lock.yaml
+            site/pnpm-lock.yaml
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm site:install
+      - run: pnpm build
+      - run: pnpm --dir site check
+      - run: pnpm --dir site test
+      - run: pnpm build:all

@@ -1,0 +1,144 @@
+{
+  "id": "ttgo-t-camera-plus",
+  "name": "TTGO T-Camera Plus",
+  "vendor": "LilyGO",
+  "chip": "ESP32 (ESP32-DOWDQ6) with 8 MB PSRAM",
+  "platform": "mcu",
+  "toolchain": "arduino",
+  "fqbn": "esp32:esp32:esp32:PSRAM=enabled,PartitionScheme=huge_app",
+  "core": "esp32:esp32",
+  "coreIndexUrl": "https://espressif.github.io/arduino-esp32/package_esp32_index.json",
+  "flashKb": 4096,
+  "ramKb": 520,
+  "usb": [
+    {
+      "vid": "0x10c4",
+      "pid": "0xea60",
+      "shared": true
+    }
+  ],
+  "pins": [
+    {
+      "name": "IO18",
+      "number": 18,
+      "capabilities": [
+        "digital",
+        "i2c-sda"
+      ],
+      "note": "I2C SDA, shared with the camera (SCCB) and the IP5306 power IC"
+    },
+    {
+      "name": "IO23",
+      "number": 23,
+      "capabilities": [
+        "digital",
+        "i2c-scl"
+      ],
+      "note": "I2C SCL, shared with the camera (SCCB) and the IP5306 power IC"
+    },
+    {
+      "name": "IO2",
+      "number": 2,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ],
+      "note": "LCD backlight"
+    },
+    {
+      "name": "IO12",
+      "number": 12,
+      "capabilities": [
+        "digital",
+        "spi"
+      ],
+      "note": "LCD CS (ST7789, 240x240)"
+    },
+    {
+      "name": "IO15",
+      "number": 15,
+      "capabilities": [
+        "digital"
+      ],
+      "note": "LCD DC"
+    },
+    {
+      "name": "IO19",
+      "number": 19,
+      "capabilities": [
+        "digital",
+        "spi"
+      ],
+      "note": "SPI MOSI, LCD and SD card"
+    },
+    {
+      "name": "IO21",
+      "number": 21,
+      "capabilities": [
+        "digital",
+        "spi"
+      ],
+      "note": "SPI SCK, LCD and SD card"
+    },
+    {
+      "name": "IO22",
+      "number": 22,
+      "capabilities": [
+        "digital",
+        "spi"
+      ],
+      "note": "SPI MISO, SD card"
+    },
+    {
+      "name": "IO0",
+      "number": 0,
+      "capabilities": [
+        "digital"
+      ],
+      "note": "SD card CS, strapping pin"
+    },
+    {
+      "name": "IO14",
+      "number": 14,
+      "capabilities": [
+        "digital"
+      ],
+      "note": "I2S microphone SCK"
+    },
+    {
+      "name": "IO32",
+      "number": 32,
+      "capabilities": [
+        "digital"
+      ],
+      "note": "I2S microphone WS"
+    },
+    {
+      "name": "IO33",
+      "number": 33,
+      "capabilities": [
+        "digital"
+      ],
+      "note": "I2S microphone data"
+    }
+  ],
+  "docsUrl": "https://github.com/Xinyuan-LilyGO/esp32-camera-screen",
+  "lastVerified": {
+    "date": "2026-12-09",
+    "runeweave": "0.2.1",
+    "core": "esp32:esp32@3.3.12",
+    "notes": "Flashed with blink and board-test: PASS 13/13 in popc monitor, the screen backlight (D2) as status light. Only D2, D4 and A0 were used; the rest of the pin map is still taken from LilyGO's sources and not checked. Its CP2104 shows as 0x10c4:0xea60. No user LED"
+  },
+  "tags": [
+    "esp32",
+    "wifi",
+    "bluetooth",
+    "camera"
+  ],
+  "maintainer": {
+    "name": "Mikkel Rohde",
+    "github": "mikkrohde"
+  },
+  "addedAt": "2026-12-02",
+  "status": "verified"
+}

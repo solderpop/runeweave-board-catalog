@@ -1,0 +1,236 @@
+{
+  "id": "arduino-nano",
+  "name": "Arduino Nano",
+  "vendor": "Arduino",
+  "chip": "ATmega328P",
+  "platform": "mcu",
+  "toolchain": "arduino",
+  "fqbn": "arduino:avr:nano:cpu=atmega328",
+  "core": "arduino:avr",
+  "usb": [
+    {
+      "vid": "0x0403",
+      "pid": "0x6001",
+      "shared": true
+    },
+    {
+      "vid": "0x1a86",
+      "pid": "0x7523",
+      "shared": true
+    }
+  ],
+  "builtinLed": "D13",
+  "onboard": [
+    {
+      "role": "led",
+      "pin": "D13"
+    }
+  ],
+  "flashKb": 32,
+  "ramKb": 2,
+  "pins": [
+    {
+      "name": "D0",
+      "number": 0,
+      "capabilities": [
+        "digital",
+        "uart-rx"
+      ],
+      "note": "UART RX (Serial, USB bridge)"
+    },
+    {
+      "name": "D1",
+      "number": 1,
+      "capabilities": [
+        "digital",
+        "uart-tx"
+      ],
+      "note": "UART TX (Serial, USB bridge)"
+    },
+    {
+      "name": "D2",
+      "number": 2,
+      "capabilities": [
+        "digital"
+      ],
+      "note": "interrupt 0"
+    },
+    {
+      "name": "D3",
+      "number": 3,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ],
+      "note": "interrupt 1"
+    },
+    {
+      "name": "D4",
+      "number": 4,
+      "capabilities": [
+        "digital"
+      ]
+    },
+    {
+      "name": "D5",
+      "number": 5,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ]
+    },
+    {
+      "name": "D6",
+      "number": 6,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ]
+    },
+    {
+      "name": "D7",
+      "number": 7,
+      "capabilities": [
+        "digital"
+      ]
+    },
+    {
+      "name": "D8",
+      "number": 8,
+      "capabilities": [
+        "digital"
+      ]
+    },
+    {
+      "name": "D9",
+      "number": 9,
+      "capabilities": [
+        "digital",
+        "pwm"
+      ]
+    },
+    {
+      "name": "D10",
+      "number": 10,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "spi"
+      ],
+      "note": "SPI SS"
+    },
+    {
+      "name": "D11",
+      "number": 11,
+      "capabilities": [
+        "digital",
+        "pwm",
+        "spi"
+      ],
+      "note": "SPI MOSI"
+    },
+    {
+      "name": "D12",
+      "number": 12,
+      "capabilities": [
+        "digital",
+        "spi"
+      ],
+      "note": "SPI MISO"
+    },
+    {
+      "name": "D13",
+      "number": 13,
+      "capabilities": [
+        "digital",
+        "spi"
+      ],
+      "note": "SPI SCK, on-board LED"
+    },
+    {
+      "name": "A0",
+      "number": 14,
+      "capabilities": [
+        "digital",
+        "analog-in"
+      ]
+    },
+    {
+      "name": "A1",
+      "number": 15,
+      "capabilities": [
+        "digital",
+        "analog-in"
+      ]
+    },
+    {
+      "name": "A2",
+      "number": 16,
+      "capabilities": [
+        "digital",
+        "analog-in"
+      ]
+    },
+    {
+      "name": "A3",
+      "number": 17,
+      "capabilities": [
+        "digital",
+        "analog-in"
+      ]
+    },
+    {
+      "name": "A4",
+      "number": 18,
+      "capabilities": [
+        "digital",
+        "analog-in",
+        "i2c-sda"
+      ],
+      "note": "I2C SDA (Wire)"
+    },
+    {
+      "name": "A5",
+      "number": 19,
+      "capabilities": [
+        "digital",
+        "analog-in",
+        "i2c-scl"
+      ],
+      "note": "I2C SCL (Wire)"
+    },
+    {
+      "name": "A6",
+      "number": 20,
+      "capabilities": [
+        "analog-in"
+      ],
+      "note": "analog input only"
+    },
+    {
+      "name": "A7",
+      "number": 21,
+      "capabilities": [
+        "analog-in"
+      ],
+      "note": "analog input only"
+    }
+  ],
+  "docsUrl": "https://docs.arduino.cc/hardware/nano/",
+  "lastVerified": {
+    "date": "2026-12-09",
+    "runeweave": "0.2.1",
+    "core": "arduino:avr@1.8.8",
+    "notes": "Flashed a CH340 clone with blink and board-test-small: release PASS (status light), debug PASS on every check in popc monitor. The clone has the old bootloader; popc's fallback to cpu=atmega328old found it. A debug build fits the old bootloader's 30 KB once value reports are left out (popc after 0.2.1)"
+  },
+  "tags": [
+    "avr",
+    "classic"
+  ],
+  "maintainer": {
+    "name": "Mikkel Rohde",
+    "github": "mikkrohde"
+  },
+  "addedAt": "2026-12-02",
+  "status": "verified"
+}

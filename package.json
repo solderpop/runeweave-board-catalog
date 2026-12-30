@@ -1,0 +1,65 @@
+{
+  "name": "runeweave-board-catalog",
+  "type": "module",
+  "version": "0.1.0",
+  "packageManager": "pnpm@11.24.0",
+  "private": true,
+  "description": "Runeweave board catalog: schema, validation, build and client for the community-maintained list of boards Runeweave builds for, microcontrollers and FPGAs, and the ClickClack modules that stack on them (Apache-2.0 code, CC-BY-4.0 data, see LICENSING.md)",
+  "author": "SolderPop <contact@solderpop.io>",
+  "license": "Apache-2.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./client": {
+      "types": "./dist/client.d.ts",
+      "default": "./dist/client.js"
+    }
+  },
+  "files": [
+    "dist",
+    "boards",
+    "modules",
+    "bin",
+    "LICENSE",
+    "LICENSING.md"
+  ],
+  "bin": {
+    "runeweave-catalog-validate": "./bin/validate.js",
+    "runeweave-catalog-serve": "./bin/serve.js",
+    "runeweave-catalog-codeowners": "./bin/codeowners.js",
+    "runeweave-catalog-build-static": "./bin/build-static.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean:dist": "rm -rf dist",
+    "validate": "node bin/validate.js boards",
+    "serve": "node bin/serve.js",
+    "test": "node --test test/*.test.ts",
+    "codeowners": "node bin/codeowners.js",
+    "codeowners:check": "node bin/codeowners.js --check",
+    "build:static": "node bin/build-static.js",
+    "preview": "pnpm build:all && wrangler dev",
+    "site:install": "node bin/site-install.js",
+    "build:site": "node bin/site-install.js && pnpm --dir site build",
+    "build:all": "pnpm build && pnpm build:site && pnpm build:static"
+  },
+  "dependencies": {
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "wrangler": "^4.156.1"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/solderpop/runeweave-board-catalog"
+  }
+}

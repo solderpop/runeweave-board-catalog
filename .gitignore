@@ -1,0 +1,12 @@
+node_modules/
+dist/
+public/
+.wrangler/
+.idea/
+site/build/
+site/.svelte-kit/
+
+# Local secrets: RW_KIT_TOKEN for the website (see .env.localsecrets.example)
+.env*
+!.env.localsecrets.example
+.dev.vars*

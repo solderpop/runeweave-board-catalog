@@ -1,0 +1,40 @@
+{
+  "id": "tempsense",
+  "name": "TempSense",
+  "vendor": "SolderPop",
+  "family": "clickclack",
+  "part": "SHT40",
+  "role": "sensor",
+  "interface": "i2c",
+  "i2c": {
+    "bus": "primary",
+    "address": "0x44",
+    "alternates": [
+      "0x45"
+    ],
+    "select": "SHT40-B part variant"
+  },
+  "connectorPins": [
+    {
+      "pin": 7,
+      "signal": "SDA"
+    },
+    {
+      "pin": 9,
+      "signal": "SCL"
+    }
+  ],
+  "detection": "i2c-scan",
+  "source": "clickclack-hardware docs/ClickClack_Pin_Allocation.ods: Master I2C Address Map",
+  "maintainer": {
+    "name": "SolderPop Hardware",
+    "github": "solderpop",
+    "url": "https://solderpop.io"
+  },
+  "addedAt": "2026-11-17",
+  "lastVerified": {
+    "date": "2026-11-17",
+    "notes": "Transcribed from ClickClack_Pin_Allocation.ods; not yet checked on hardware"
+  },
+  "status": "official"
+}
